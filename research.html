@@ -1,27 +1,23 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    
+
     <title>科学研究 | 承担项目、代表性论文与专利成果 | 杨贵军教授团队</title>
-    
+
     <meta name="keywords" content="杨贵军,科研项目,遥感顶刊论文,RSE,智慧农业大数据,农业遥感专利,学术专著"/>
-    <meta name="description" content="杨贵军教授团队在农业定量遥感领域硕果累累。页面展示了团队承担的国家重点研发计划、国家自然科学基金项目，以及在RSE、One Earth等顶刊发表的代表性论文和授权专利。"/>
-    
-    <link href="css/index.css" rel="stylesheet">
-    <link href="css/banner-1.css" rel="stylesheet">
-    <link href="css/banner-2.css" rel="stylesheet">
-    <script src="js/jquery-1.9.1.min.js"></script>
-    <script src="js/superslide.2.1.js"></script>
+    <meta name="description" content="杨贵军教授团队在农业定量遥感领域硕果累累。页面展示了团队承担的国家重点研发计划、国家自然科学基金项目，以及在 RSE、One Earth 等顶刊发表的代表性论文、授权专利与学术专著。"/>
+
+    <link href="css/index.css" rel="stylesheet"/>
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "杨贵军教授团队科学研究成果",
-      "description": "包含国家级科研项目、SCI一区顶刊论文、发明专利及学术专著列表。",
+      "description": "包含国家级科研项目、SCI 一区顶刊论文、发明专利及学术专著列表。",
       "breadcrumb": "首页 > 科学研究",
       "mainEntity": {
         "@type": "ItemList",
@@ -37,183 +33,345 @@
 </head>
 
 <body>
-<h1 style="position:absolute; left:-9999px;">杨贵军教授团队科研成果：项目、论文、专利与专著</h1>
+<h1 class="sr-only">杨贵军教授团队科研成果：项目、论文、专利与专著</h1>
 
-<div id="topbg">
-    <div id="topm">
-        <div class="logo">
-            <a href="index.html">
-                <img src="images/logochd.png" width="300" alt="长安大学 logo - 杨贵军团队科研成果展示">
-            </a>
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand-lockup">
+            <img src="images/logochd.png" class="brand-logo" alt="长安大学 logo - 杨贵军教授团队"/>
+            <span class="brand-divider" aria-hidden="true"></span>
+            <div class="brand-text">
+                <span class="brand-title">农业定量遥感研究团队 · Yang Lab</span>
+                <span class="brand-subtitle">农业农村部农业遥感机理与定量遥感重点实验室 ｜ 长安大学</span>
+            </div>
+        </a>
+        <div class="header-badge">
+            <span class="header-badge-main">Quantitative Remote Sensing in Agriculture</span>
+            <span class="header-badge-sub">机理建模 · 智能感知 · 智慧农业</span>
         </div>
     </div>
-</div>
+</header>
 
-<div class="menubox">
-    <nav id="nav-menu">
-        <ul class="menu">
-            <li class="stmenu"><h3><a href="index.html" class="xialaguang"><span>首页</span></a></h3></li>
-            <li class="stmenu">
-                <h3><a href="members.html" class="xialaguang"><span>团队成员</span></a></h3>
-                <ul class="children">
-                    <li><a href="members.html#tea1"><span>团队老师</span></a></li>
-                    <li><a href="members.html#curr1"><span>博士研究生</span></a></li>
-                    <li><a href="members.html#curr2"><span>硕士研究生</span></a></li>
-                    <li><a href="members.html#alu"><span>历届毕业生</span></a></li>
+<div class="nav-wrapper">
+    <nav class="nav-inner" aria-label="主导航">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-label="展开导航菜单">
+            <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>导航菜单</span>
+        </button>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">首页</a></li>
+            <li class="nav-item">
+                <a href="members.html" class="nav-link">团队成员 <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <ul class="nav-dropdown">
+                    <li><a href="members.html#tea1">团队老师</a></li>
+                    <li><a href="members.html#curr1">博士研究生</a></li>
+                    <li><a href="members.html#curr2">硕士研究生</a></li>
+                    <li><a href="members.html#alu">历届毕业生</a></li>
                 </ul>
             </li>
-            <li class="stmenu">
-                <h3><a href="introduction.html" class="xialaguang"><span>研究领域</span></a></h3>
-                <ul class="children">
-                    <li><a href="introduction.html#area1"><span>作物辐射传输模型</span></a></li>
-                    <li><a href="introduction.html#area2"><span>作物水分生产力模型</span></a></li>
-                    <li><a href="introduction.html#area3"><span>作物与土壤参量反演</span></a></li>
-                    <li><a href="introduction.html#area4"><span>农业传感器研发</span></a></li>
+            <li class="nav-item">
+                <a href="introduction.html" class="nav-link">研究领域 <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <ul class="nav-dropdown">
+                    <li><a href="introduction.html#area1">作物辐射传输模型</a></li>
+                    <li><a href="introduction.html#area2">作物水分生产力模型</a></li>
+                    <li><a href="introduction.html#area3">作物与土壤参量反演</a></li>
+                    <li><a href="introduction.html#area4">农业传感器研发</a></li>
                 </ul>
             </li>
-            <li class="stmenu">
-                <h3><a href="research.html" class="navhover"><span>科学研究</span></a></h3>
-                <ul class="children">
-                    <li><a href="research.html#re1"><span>承担项目</span></a></li>
-                    <li><a href="research.html#re2"><span>代表性论文</span></a></li>
-                    <li><a href="research.html#re3"><span>发明专利</span></a></li>
-                    <li><a href="research.html#re4"><span>专著</span></a></li>
+            <li class="nav-item">
+                <a href="research.html" class="nav-link active">科学研究 <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <ul class="nav-dropdown">
+                    <li><a href="research.html#re1">承担项目</a></li>
+                    <li><a href="research.html#re2">代表性论文</a></li>
+                    <li><a href="research.html#re3">发明专利</a></li>
+                    <li><a href="research.html#re4">学术专著</a></li>
                 </ul>
             </li>
-            <li class="stmenu"><h3><a href="inter.html" class="xialaguang"><span>合作交流</span></a></h3></li>
-            <li class="stmenu"><h3><a href="platform.html" class="xialaguang"><span>论文鉴赏</span></a></h3></li>
-            <li class="stmenu"><h3><a href="recruit.html" class="xialaguang"><span>团队简讯</span></a></h3></li>
-            <li class="stmenu"><h3><a href="team.html" class="xialaguang"><span>团队风采</span></a></h3></li>
+            <li class="nav-item"><a href="inter.html" class="nav-link">合作交流</a></li>
+            <li class="nav-item"><a href="platform.html" class="nav-link">论文鉴赏</a></li>
+            <li class="nav-item"><a href="recruit.html" class="nav-link">团队简讯</a></li>
+            <li class="nav-item"><a href="team.html" class="nav-link">团队风采</a></li>
         </ul>
     </nav>
 </div>
 
-<script type="text/javascript">
-    $('#nav-menu .menu > li').hover(function () {
-        $(this).find('.children').animate({opacity: 'show', height: 'show'}, 200);
-        $(this).find('.xialaguang').addClass('navhover');
-    }, function () {
-        $('.children').stop(true, true).hide();
-        $('.xialaguang').removeClass('navhover');
-    });
-</script>
-
-<div class="part">
-    <section id="re1" class="part2">
-        <h2 class="area">承担项目</h2>
-        <div class="des2">
-            实验室团队近年来承担国家重点研发计划、国自科国际合作项目、国家自然科学基金等国家和省部级科研项目 20 余项。
-            <ol class="project-list">
-                <li>国家自然科学基金国际(地区)合作与交流项目，复杂秸秆覆盖条件下麦田光谱响应机理模型及残茬碳含量反演，2026.01-2028.12</li>
-                <li>国家重点研发计划项目，粮食生产大数据平台研发与应用，2023.12-2028.12</li>
-                <li>国家重点研发计划项目，基于多平台遥感和物联网感知的苹果生产全程精准优管关键技术，2019.03-2022.02</li>
-                <li>国家自然科学基金面上项目，高时空遥感地表温度融合与冷-热积量模型耦合的苹果花期预测研究，2022.01-2025.12</li>
-                <li>国家自然科学基金青年科学基金项目，小麦条锈病遥感监测中的农田胁迫易混机理与区分模型研究，2014.01-2016.12</li>
-                <li>国家自然科学基金面上项目，基于同化策略的地表温度多模式降尺度方法及其不确定性研究，2013.01-2016.12</li>
-                <li>国家自然科学基金青年科学基金，基于农田信息与土壤-叶片-冠层-大气辐射传输耦合模型模拟多维遥感数据方法研究，2010.01-2012.12</li>
-                <li>国家 863 项目子课题，微小型无人机遥感信息获取与作物养分管理技术，2013.01-2014.12</li>
-                <li>国家 973 计划子课题，作物生长过程综合观测实验与遥感应用示范，2009.01-2011.12</li>
-                <li>农业农村部农业科技创新能力条件建设项目，农业农村部农业遥感机理与定量遥感重点实验室建设项目，2021.07-2022.12</li>
-                <li>河南省重点研发专项，新型种质资源创制的共性关键技术研发，2025.01-2027.12</li>
-            </ol>
+<main class="main-content">
+    <section class="page-banner">
+        <div class="page-banner-text">
+            <h2>科学研究</h2>
+            <p>系统展示团队近年承担的国家级与省部级重大科研项目、国际顶刊代表性论文、授权发明专利与学术专著。</p>
+        </div>
+        <div class="anchor-pills">
+            <a href="#re1" class="anchor-pill">承担项目 <span class="pill-count" data-count-selector="#re1 .project-row"></span></a>
+            <a href="#re2" class="anchor-pill">代表性论文 <span class="pill-count" data-count-selector="#re2 .citation-row"></span></a>
+            <a href="#re3" class="anchor-pill">发明专利 <span class="pill-count" data-count-selector="#re3 .patent-card"></span></a>
+            <a href="#re4" class="anchor-pill">学术专著 <span class="pill-count" data-count-selector="#re4 .book-card"></span></a>
         </div>
     </section>
 
-    <section id="re2" class="part2">
-        <h2 class="area">代表性论文</h2>
-        <div class="des2">
-            <ol class="paper-list">
-                <li>Yang G J*, Xu Z H, Qi Q, et al. Skyeye meets AI: Minimizing information asymmetry in agricultural insurance. <strong>The Innovation</strong>, 2026, 7(11), 101599. (IF 39.5)
-                    <a href="https://doi.org/10.1016/j.xinn.2026.101599">DOI: 10.1016/j.xinn.2026.101599</a>
-                </li>
-				<li>
-				Zhang W J, Yang G J*, et al. 
-				Toward accurate disease diagnosis of fruit trees: Integrating a novel dual-angle vegetation index with canopy vertical distribution knowledge.
-				<strong>REMOTE SENSING OF ENVIRONMENT</strong>. 
-				2026. (SCI一区，IF 12.3)
-				</li>
-				
-				<li>
-				Wen H R, Yang G J*, et al. 
-				PROSPECT-S: A Model for Spike Optical Properties Considering Winter Wheat Growth Dynamics. 
-				<strong>﻿Journal of Remote Sensing</strong>. 
-				2026. (SCI一区，IF 6.8)
-				</li>
-				
-			    <li>
-				Tang A H, Yang G J*, et al. 
-				RNT_Wheat: A near-real-time UAV framework based on optimized sampling and improved SI for nitrogen topdressing. 
-				<strong>Computers and Electronics in Agriculture</strong>. 
-				2026. (SCI一区，IF 8.9)
-				</li>
-                <li>
-				杨贵军, 赵春江, 杨小冬, 等. 粮食生产大数据平台研究进展与展望 [J]. 智慧农业(中英文), 2025, 7(02): 1-12.
-				</li>
-                <li>
-				Zhang W J, Yang G J*, et al. 
-				The impacts of tree shape, disease distribution and observation geometry on the performances of disease spectral indices of apple trees. 
-				<strong>REMOTE SENSING OF ENVIRONMENT</strong>. 
-				2025. (SCI一区，IF 11.4)
-				</li>
-                <li>Li L C, Yang G J*, et al. Global warming increases the risk of crop yield failures driven by climate oscillations. <strong>ONE EARTH</strong>. 2025. (SCI一区，IF 15.3)</li>
-                <li>Chen W N, Yang G J*, et al. Prediction of wheat stem biomass using a new unified model driven by phenological variable under remote-sensed canopy vegetation index constraints. <strong>Artificial Intelligence in Agriculture</strong>, 2025. (SCI一区，IF 12.4)</li>
-                <li>Chen W N, Yang G J*, et al. Estimating winter wheat biomass by coupling deep learning and hierarchical model using proximal remote sensing data. <strong>The Crop Journal</strong>, 2025. (SCI一区，IF 5.6)</li>
-                <li>Qi N, Yang G J*, et al. Decoupling tea-bud heap structure from non-imaging hyperspectral spectra for accurate single-bud trace biochemistry retrieval. <strong>ARTIFICIAL INTELLIGENCE IN AGRICULTURE</strong>, 2025. (SCI一区，IF 12.4)</li>
-                <li>Chen J P, Yang G J*, et al. Estimating wheat above-ground biomass by integrating dry matter allocation and phenology information. <strong>EUROPEAN JOURNAL OF AGRONOMY</strong>, 2025. (SCI一区，IF 5.5)</li>
-                <li>Chen J P, Yang G J*, et al. Exploring the depth of the maize canopy LAI detected by spectroscopy based on simulations and in situ measurements. <strong>PLANT PHENOMICS</strong>, 2025. (SCI一区，IF 6.4)</li>
-                <li>Chen J P, Yang G J*, et al. Identification of seed maize fields from hyperspectral imagery by fusion of spectral and spatial features. <strong>COMPUTERS AND ELECTRONICS IN AGRICULTURE</strong>, 2025. (SCI一区，IF 8.9)</li>
-                <li>Zhang J, Yang G J*, et al. Wheat yield prediction using an enhanced WOFOST with soil stratified hydrothermal module driven by GLASS and ERA5-land products over Yellow River Basin. <strong>COMPUTERS AND ELECTRONICS IN AGRICULTURE</strong>. 2025. (SCI一区，IF 8.9)</li>
-                <li>Zhang Y M, Yang G J*, et al. Field-scale irrigated winter wheat mapping using a novel cross-region slope length index in 3D canopy hydrothermal and spectral feature space. <strong>INT. J. APPLIED EARTH OBS. GEOINFORMATION</strong>. 2025. (SCI一区，IF 8.6)</li>
-                <li>Li H L, Yang G J*, et al. Revealing the spectral bands that make generic remote estimates of leaf area index in wheat crop over various interference factors and planting conditions. <strong>COMPUTERS AND ELECTRONICS IN AGRICULTURE</strong>, 2025. (SCI一区，IF 8.9)</li>
-                <li>Tang A H, Yang G J*, et al. Estimation of SOC using VNIR and MIR hyperspectral data based on spectral-to-image transforming and multi-channel CNN. <strong>COMPUTERS AND ELECTRONICS IN AGRICULTURE</strong>. 2025. (SCI一区，IF 8.9)</li>
-                <li>Zhang J, Yang G J*, et al. Estimation of winter wheat yield by assimilating MODIS LAI and VIC optimized soil moisture into the WOFOST model. <strong>EUROPEAN JOURNAL OF AGRONOMY</strong>. 2025. (SCI一区，IF 5.5)</li>
-                <li>Chen R Q, Yang G J*, et al. An orchard mapping index and mapping algorithm coupling orchard phenology and green-holding characteristics from time-series sentinel-2 images. <strong>COMPUTERS AND ELECTRONICS IN AGRICULTURE</strong>. 2024. (SCI一区，IF 8.9)</li>
-            </ol>
+    <section id="re1" class="content-section">
+        <div class="section-header">
+            <h2 class="section-title">承担项目</h2>
+            <span class="section-count" data-count-selector="#re1 .project-row" data-count-prefix="代表性项目 " data-count-suffix=" 项"></span>
+        </div>
+        <p class="section-lead">实验室团队近年来承担国家重点研发计划、国家自然科学基金国际合作项目、面上项目及省部级重点研发专项 20 余项，代表性项目如下：</p>
+        <ol class="academic-list">
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家自然科学基金国际（地区）合作与交流项目</strong>：复杂秸秆覆盖条件下麦田光谱响应机理模型及残茬碳含量反演</span></div>
+                <span class="project-period">2026.01–2028.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>河南省重点研发专项</strong>：新型种质资源创制的共性关键技术研发</span></div>
+                <span class="project-period">2025.01–2027.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家重点研发计划项目</strong>：粮食生产大数据平台研发与应用</span></div>
+                <span class="project-period">2023.12–2028.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家自然科学基金面上项目</strong>：高时空遥感地表温度融合与冷-热积量模型耦合的苹果花期预测研究</span></div>
+                <span class="project-period">2022.01–2025.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>农业农村部农业科技创新能力条件建设项目</strong>：农业农村部农业遥感机理与定量遥感重点实验室建设项目</span></div>
+                <span class="project-period">2021.07–2022.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家重点研发计划项目</strong>：基于多平台遥感和物联网感知的苹果生产全程精准优管关键技术</span></div>
+                <span class="project-period">2019.03–2022.02</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家自然科学基金青年科学基金项目</strong>：小麦条锈病遥感监测中的农田胁迫易混机理与区分模型研究</span></div>
+                <span class="project-period">2014.01–2016.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家自然科学基金面上项目</strong>：基于同化策略的地表温度多模式降尺度方法及其不确定性研究</span></div>
+                <span class="project-period">2013.01–2016.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家 863 计划子课题</strong>：微小型无人机遥感信息获取与作物养分管理技术</span></div>
+                <span class="project-period">2013.01–2014.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家自然科学基金青年科学基金项目</strong>：基于农田信息与土壤-叶片-冠层-大气辐射传输耦合模型模拟多维遥感数据方法研究</span></div>
+                <span class="project-period">2010.01–2012.12</span>
+            </li>
+            <li class="project-row">
+                <div class="project-main"><span><strong>国家 973 计划子课题</strong>：作物生长过程综合观测实验与遥感应用示范</span></div>
+                <span class="project-period">2009.01–2011.12</span>
+            </li>
+        </ol>
+    </section>
+
+    <section id="re2" class="content-section">
+        <div class="section-header">
+            <h2 class="section-title">代表性论文</h2>
+            <span class="section-count" data-count-selector="#re2 .citation-row" data-count-prefix="近年精选 " data-count-suffix=" 篇"></span>
+        </div>
+        <ol class="academic-list">
+            <li class="citation-row">
+                <div class="citation-body">
+                    Duan R F, <strong>Yang G J*</strong>, et al. Artificial Intelligence for Spatio-Temporal-Spectral Enhancement in Agricultural Remote Sensing: Progress, Challenges, and Perspective. <span class="citation-journal">Artificial Intelligence in Agriculture</span>, 2026.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 16.1</span><a href="https://www.sciencedirect.com/science/article/pii/S2589721726001443" target="_blank" rel="noopener" class="citation-doi">原文</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    <strong>Yang G J*</strong>, Xu Z H, Qi Q, et al. Skyeye meets AI: Minimizing information asymmetry in agricultural insurance. <span class="citation-journal">The Innovation</span>, 2026, 7(11), 101599.
+                    <span class="citation-tags"><span class="badge badge-gold">SCI 一区</span><span class="badge badge-green">IF 39.5</span><a href="https://doi.org/10.1016/j.xinn.2026.101599" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Zhang W J, <strong>Yang G J*</strong>, et al. Toward accurate disease diagnosis of fruit trees: Integrating a novel dual-angle vegetation index with canopy vertical distribution knowledge. <span class="citation-journal">Remote Sensing of Environment</span>, 2026.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 12.3</span><a href="https://www.sciencedirect.com/science/article/pii/S0034425726003433" target="_blank" rel="noopener" class="citation-doi">原文</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Wen H R, <strong>Yang G J*</strong>, et al. PROSPECT-S: A Model for Spike Optical Properties Considering Winter Wheat Growth Dynamics. <span class="citation-journal">Journal of Remote Sensing</span>, 2026.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 6.8</span><a href="https://spj.science.org/doi/10.34133/remotesensing.1048" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Tang A H, <strong>Yang G J*</strong>, et al. RNT_Wheat: A near-real-time UAV framework based on optimized sampling and improved SI for nitrogen topdressing. <span class="citation-journal">Computers and Electronics in Agriculture</span>, 2026.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.9</span><a href="https://doi.org/10.1016/j.compag.2026.111707" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    <strong>杨贵军</strong>, 赵春江, 杨小冬, 等. 粮食生产大数据平台研究进展与展望 [J]. <span class="citation-journal">智慧农业（中英文）</span>, 2025, 7(02): 1–12.
+                    <span class="citation-tags"><span class="badge badge-slate">中文综述</span><a href="https://www.smartag.net.cn/CN/10.12133/j.smartag.SA202409014" target="_blank" rel="noopener" class="citation-doi">原文</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Zhang W J, <strong>Yang G J*</strong>, et al. The impacts of tree shape, disease distribution and observation geometry on the performances of disease spectral indices of apple trees. <span class="citation-journal">Remote Sensing of Environment</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 11.4</span><a href="https://doi.org/10.1016/j.rse.2025.114953" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Li L C, <strong>Yang G J*</strong>, et al. Global warming increases the risk of crop yield failures driven by climate oscillations. <span class="citation-journal">One Earth</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 15.3</span><a href="https://doi.org/10.1016/j.oneear.2025.101318" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Chen W N, <strong>Yang G J*</strong>, et al. Prediction of wheat stem biomass using a new unified model driven by phenological variable under remote-sensed canopy vegetation index constraints. <span class="citation-journal">Artificial Intelligence in Agriculture</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 12.4</span><a href="https://doi.org/10.1016/j.aiia.2025.11.007" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Chen W N, <strong>Yang G J*</strong>, et al. Estimating winter wheat biomass by coupling deep learning and hierarchical model using proximal remote sensing data. <span class="citation-journal">The Crop Journal</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 5.6</span><a href="https://www.sciencedirect.com/science/article/pii/S2214514125002831" target="_blank" rel="noopener" class="citation-doi">原文</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Qi N, <strong>Yang G J*</strong>, et al. Decoupling tea-bud heap structure from non-imaging hyperspectral spectra for accurate single-bud trace biochemistry retrieval. <span class="citation-journal">Artificial Intelligence in Agriculture</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 12.4</span></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Chen J P, <strong>Yang G J*</strong>, et al. Estimating wheat above-ground biomass by integrating dry matter allocation and phenology information. <span class="citation-journal">European Journal of Agronomy</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 5.5</span></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Chen J P, <strong>Yang G J*</strong>, et al. Exploring the depth of the maize canopy LAI detected by spectroscopy based on simulations and in situ measurements. <span class="citation-journal">Plant Phenomics</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 6.4</span></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Chen J P, <strong>Yang G J*</strong>, et al. Identification of seed maize fields from hyperspectral imagery by fusion of spectral and spatial features. <span class="citation-journal">Computers and Electronics in Agriculture</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.9</span></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Zhang J, <strong>Yang G J*</strong>, et al. Wheat yield prediction using an enhanced WOFOST with soil stratified hydrothermal module driven by GLASS and ERA5-land products over Yellow River Basin. <span class="citation-journal">Computers and Electronics in Agriculture</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.9</span><a href="https://doi.org/10.1016/j.compag.2025.110669" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Zhang Y M, <strong>Yang G J*</strong>, et al. Field-scale irrigated winter wheat mapping using a novel cross-region slope length index in 3D canopy hydrothermal and spectral feature space. <span class="citation-journal">International Journal of Applied Earth Observation and Geoinformation</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.6</span><a href="https://doi.org/10.1016/j.jag.2025.104628" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Li H L, <strong>Yang G J*</strong>, et al. Revealing the spectral bands that make generic remote estimates of leaf area index in wheat crop over various interference factors and planting conditions. <span class="citation-journal">Computers and Electronics in Agriculture</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.9</span></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Tang A H, <strong>Yang G J*</strong>, et al. Estimation of SOC using VNIR and MIR hyperspectral data based on spectral-to-image transforming and multi-channel CNN. <span class="citation-journal">Computers and Electronics in Agriculture</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.9</span><a href="https://doi.org/10.1016/j.compag.2025.109986" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Zhang J, <strong>Yang G J*</strong>, et al. Estimation of winter wheat yield by assimilating MODIS LAI and VIC optimized soil moisture into the WOFOST model. <span class="citation-journal">European Journal of Agronomy</span>, 2025.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 5.5</span><a href="https://doi.org/10.1016/j.eja.2024.127497" target="_blank" rel="noopener" class="citation-doi">DOI</a></span>
+                </div>
+            </li>
+            <li class="citation-row">
+                <div class="citation-body">
+                    Chen R Q, <strong>Yang G J*</strong>, et al. An orchard mapping index and mapping algorithm coupling orchard phenology and green-holding characteristics from time-series Sentinel-2 images. <span class="citation-journal">Computers and Electronics in Agriculture</span>, 2024.
+                    <span class="citation-tags"><span class="badge badge-blue">SCI 一区</span><span class="badge badge-green">IF 8.9</span></span>
+                </div>
+            </li>
+        </ol>
+    </section>
+
+    <section id="re3" class="content-section">
+        <div class="section-header">
+            <h2 class="section-title">发明专利</h2>
+            <span class="section-count" data-count-selector="#re3 .patent-card" data-count-prefix="代表性专利 " data-count-suffix=" 项"></span>
+        </div>
+        <p class="section-lead">团队累计获授权作物监测、传感设备、光谱校正与智能数据处理等领域发明专利 20 余项，部分代表性专利如下：</p>
+        <div class="patent-grid">
+            <div class="patent-card"><span class="patent-title"><span>一种基于 E-INFORM 模型的作物冠层结构参数反演方法</span></span><span class="patent-code">CN202311122301.7</span></div>
+            <div class="patent-card"><span class="patent-title"><span>茶芽密度检测方法及装置</span></span><span class="patent-code">CN202210247897.2</span></div>
+            <div class="patent-card"><span class="patent-title"><span>茶堆的光谱数据处理方法、装置及电子设备</span></span><span class="patent-code">CN202510125334.X</span></div>
+            <div class="patent-card"><span class="patent-title"><span>基于遥感图像的植物苗期出苗质量评估方法及装置</span></span><span class="patent-code">CN202410760939.1</span></div>
+            <div class="patent-card"><span class="patent-title"><span>一种气象环境参数及光谱同步测量系统及方法</span></span><span class="patent-code">CN202010431602.8</span></div>
+            <div class="patent-card"><span class="patent-title"><span>作物三维动态光谱数据模拟方法及装置</span></span><span class="patent-code">CN202411482002.9</span></div>
+            <div class="patent-card"><span class="patent-title"><span>高光谱激光雷达传感器</span></span><span class="patent-code">CN202420458393.X</span></div>
+            <div class="patent-card"><span class="patent-title"><span>光谱反射率实时辐射校正方法及装置</span></span><span class="patent-code">CN202410845774.8</span></div>
+            <div class="patent-card"><span class="patent-title"><span>图像融合方法、高光谱激光雷达传感器及系统</span></span><span class="patent-code">CN202410269801.1</span></div>
+            <div class="patent-card"><span class="patent-title"><span>一种农作物长势预测方法及系统</span></span><span class="patent-code">CN202010307610.1</span></div>
         </div>
     </section>
 
-    <section id="re3" class="part2">
-        <h2 class="area">发明专利</h2>
-        <div class="des2">
-            <p>授权作物监测、存储介质、电子设备、数据处理等领域发明专利 20 余项。部分专利如下：</p>
-            <ol class="patent-list">
-                <li>一种基于 E-INFORM 模型的作物冠层结构参数反演方法。CN202311122301.7</li>
-                <li>茶芽密度检测方法及装置。CN202210247897.2</li>
-                <li>茶堆的光谱数据处理方法、装置及电子设备。CN202510125334.X</li>
-                <li>基于遥感图像的植物苗期出苗质量评估方法及装置。CN202410760939.1</li>
-                <li>一种气象环境参数及光谱同步测量系统及方法。CN202010431602.8</li>
-                <li>作物三维动态光谱数据模拟方法及装置。CN202411482002.9</li>
-                <li>高光谱激光雷达传感器。CN202420458393.X</li>
-                <li>光谱反射率实时辐射校正方法及装置。CN202410845774.8</li>
-                <li>图像融合方法、高光谱激光雷达传感器及系统。CN202410269801.1</li>
-                <li>一种农作物长势预测方法及系统。CN202010307610.1</li>
-            </ol>
+    <section id="re4" class="content-section">
+        <div class="section-header">
+            <h2 class="section-title">学术专著</h2>
+            <span class="section-count" data-count-selector="#re4 .book-card" data-count-prefix="共 " data-count-suffix=" 部"></span>
+        </div>
+        <p class="section-lead">团队在农业定量遥感、作物表型信息获取及智慧农业决策等领域深耕多年，先后出版多部学术专著：</p>
+        <div class="book-grid">
+            <article class="book-card">
+                <span class="book-year">2025</span>
+                <div class="book-info">
+                    <h3>《农业定量遥感技术与应用》</h3>
+                    <p>杨贵军，等 著 · 华中科技大学出版社</p>
+                </div>
+            </article>
+            <article class="book-card">
+                <span class="book-year">2024</span>
+                <div class="book-info">
+                    <h3>《农业无人机遥感与应用》</h3>
+                    <p>杨贵军，等 著 · 科学出版社</p>
+                </div>
+            </article>
+            <article class="book-card">
+                <span class="book-year">2019</span>
+                <div class="book-info">
+                    <h3>《作物氮素定量遥感与应用》</h3>
+                    <p>杨贵军，等 著 · 科学出版社</p>
+                </div>
+            </article>
+            <article class="book-card">
+                <span class="book-year">2012</span>
+                <div class="book-info">
+                    <h3>《农田辐射传输机理与遥感成像模拟》</h3>
+                    <p>杨贵军 著 · 北京：气象出版社</p>
+                </div>
+            </article>
         </div>
     </section>
-    
-    <section id="re4" class="part2">
-        <h2 class="area">学术专著</h2>
-        <div class="des2">
-            <p>团队在农业定量遥感、作物表型资讯获取及智慧农业决策等领域深耕多年，先后出版多部学术专著：</p>
-            <ol class="book-list">
-                <li>杨贵军, 等. 《农业定量遥感技术与应用》. 华中科技大学出版社, 2025</li>
-                <li>杨贵军, 等. 《农业无人机遥感与应用》. 科学出版社, 2024</li>
-                <li>杨贵军, 等. 《作物氮素定量遥感与应用》. 科学出版社, 2019</li>
-                <li>杨贵军. 《农田辐射传输机理与遥感成像模拟》. 北京：气象出版社, 2012</li>
-            </ol>
-        </div>
-    </section>
-</div>
+</main>
 
-<div class="footer">
-    <div class="footmm">
-        <div class="foot-logos">
-            <img src="images/xh2.jpg" alt="长安大学地测学院 logo">
-            <img src="images/logoNercita.png" alt="国家农业信息化工程技术研究中心 logo">
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-logos">
+            <div class="footer-logo-badge"><img src="images/xh2.jpg" alt="长安大学校徽"/></div>
+            <div class="footer-logo-badge"><img src="images/logoNercita.png" alt="国家农业信息化工程技术研究中心标志"/></div>
         </div>
-        <p>农业农村部农业遥感机理与定量遥感重点实验室 &copy; 2026 版权所有</p>
-        <p>地址：北京市海淀区曙光花园中路11号北京农科大厦A座 | 西安市长安大学地测学院</p>
+        <div class="footer-info">
+            <p>农业农村部农业遥感机理与定量遥感重点实验室 &copy; 2026 版权所有</p>
+            <p class="footer-address">地址：北京市海淀区曙光花园中路11号北京农科大厦A座 ｜ 陕西省西安市长安大学地测学院</p>
+        </div>
+        <div class="footer-links" aria-label="快捷导航">
+            <a href="index.html">首页</a>
+            <a href="members.html">团队成员</a>
+            <a href="introduction.html">研究领域</a>
+            <a href="platform.html">论文鉴赏</a>
+            <a href="recruit.html">团队简讯</a>
+            <a href="team.html">团队风采</a>
+        </div>
     </div>
-</div>
+</footer>
+
+<script src="js/site.js"></script>
 </body>
 </html>
